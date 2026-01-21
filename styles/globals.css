@@ -1,0 +1,79 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  @apply box-border;
+}
+
+body {
+  @apply bg-gradient-to-br from-gray-950 via-gray-900 to-red-950 text-gray-100 overflow-x-hidden;
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Bebas Neue', sans-serif;
+  @apply tracking-wider;
+}
+
+.bg-grid {
+  @apply fixed inset-0 pointer-events-none z-0;
+  background-image: linear-gradient(rgba(255, 255, 255, 0.02) 1px, transparent 1px),
+                    linear-gradient(90deg, rgba(255, 255, 255, 0.02) 1px, transparent 1px);
+  background-size: 80px 80px;
+  opacity: 0.7;
+}
+
+.pill {
+  @apply px-4 py-2 rounded-full border border-red-600 font-bold text-white inline-flex items-center gap-2 transition-transform hover:translate-y-[-1px] hover:shadow-lg;
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.16), rgba(220, 38, 38, 0.05));
+}
+
+.pill.ghost {
+  @apply border-gray-600 bg-gray-800/20;
+}
+
+.card {
+  @apply bg-gray-900/50 border border-red-900/30 rounded-2xl p-5 relative overflow-hidden shadow-lg transition-all hover:translate-y-[-4px] hover:border-red-600;
+}
+
+.tag {
+  @apply inline-block px-2 py-1 rounded-full text-xs font-bold border border-gray-600 text-white;
+}
+
+.tag.accent {
+  @apply border-red-600 text-red-400 bg-red-900/10;
+}
+
+.button {
+  @apply px-4 py-2 rounded-lg border border-red-600 text-white font-bold transition-all hover:translate-y-[-1px] hover:shadow-lg;
+  background: linear-gradient(135deg, rgba(220, 38, 38, 0.16), rgba(220, 38, 38, 0.05));
+}
+
+.button.ghost {
+  @apply border-gray-600 bg-gray-800/20;
+}
+
+.button.full {
+  @apply w-full text-center;
+}
+
+.section-heading {
+  @apply mb-8 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 flex-wrap;
+}
+
+.section-subtext {
+  @apply text-gray-400 max-w-2xl mt-2;
+}
+
+.grid-auto-3 {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5;
+}
+
+.grid-auto-4 {
+  @apply grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-5;
+}
+
+a {
+  @apply text-inherit;
+}
