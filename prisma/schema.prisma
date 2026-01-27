@@ -1,0 +1,38 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = env("DATABASE_URL")
+}
+
+model Profile {
+  id       Int     @id @default(autoincrement())
+  username String  @unique
+  bio      String?
+  theme    String?
+  top8     String?  // comma-separated
+}
+
+model Post {
+  id      Int     @id @default(autoincrement())
+  author  String
+  content String
+  ts      DateTime @default(now())
+}
+
+model Follow {
+  id     Int    @id @default(autoincrement())
+  actor  String
+  target String
+  @@unique([actor, target])
+}
+
+model Message {
+  id      Int     @id @default(autoincrement())
+  from    String
+  to      String
+  content String
+  ts      DateTime @default(now())
+}
