@@ -62,7 +62,20 @@ export default function MessagesView({ initialTo }: { initialTo?: string }) {
           <input className="w-full p-2" value={target} onChange={e => setTarget(e.target.value)} placeholder="target-handle" />
         </div>
         <div className="flex gap-2">
-          <button onClick={() => { if (viewer) fetch(`/api/messages?user=${encodeURIComponent(viewer)}`).then(r=>r.ok&&r.json().then(d=>setMessages(d))).catch(()=>{}) }} className="px-3 py-1 border rounded">Refresh</button>
+          <button
+            onClick={async () => {
+              if (!viewer) return
+              try {
+                const res = await fetch(`/api/messages?user=${encodeURIComponent(viewer)}`)
+                if (res.ok) setMessages(await res.json())
+              } catch (e) {
+                console.error(e)
+              }
+            }}
+            className="px-3 py-1 border rounded"
+          >
+            Refresh
+          </button>
         </div>
       </div>
 

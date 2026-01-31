@@ -1,5 +1,5 @@
 import { NextResponse } from 'next/server'
-import { getProfile, upsertProfile } from '../../../../../../lib/server/db'
+import { getProfile, upsertProfile } from '../../../../lib/server/db'
 
 export async function GET(req: Request, { params }: { params: { username: string } }) {
   const { username } = params

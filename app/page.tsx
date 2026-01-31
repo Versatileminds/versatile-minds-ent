@@ -22,9 +22,9 @@ export default function Home() {
           <a href="#lyrics" className="pill ghost">See lyrics</a>
         </div>
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
-          <iframe src="https://open.spotify.com/embed/track/4tstvu3NmGvtfdn5LTeLaP" className="w-full rounded-lg" height="352" frameBorder="0" allowFullScreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-          <iframe src="https://open.spotify.com/embed/artist/0k5pgSCJJTeYgVHdzXnCd6" className="w-full rounded-lg" height="352" frameBorder="0" allowFullScreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
-          <iframe src="https://open.spotify.com/embed/artist/5XEn3TNxYLn7uFrqbMGAaB" className="w-full rounded-lg" height="352" frameBorder="0" allowFullScreen="" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+          <iframe src="https://open.spotify.com/embed/track/4tstvu3NmGvtfdn5LTeLaP" className="w-full rounded-lg" height="352" frameBorder="0" allowFullScreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+          <iframe src="https://open.spotify.com/embed/artist/0k5pgSCJJTeYgVHdzXnCd6" className="w-full rounded-lg" height="352" frameBorder="0" allowFullScreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
+          <iframe src="https://open.spotify.com/embed/artist/5XEn3TNxYLn7uFrqbMGAaB" className="w-full rounded-lg" height="352" frameBorder="0" allowFullScreen allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"></iframe>
         </div>
       </section>
 

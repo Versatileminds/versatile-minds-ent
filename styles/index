@@ -1,0 +1,38 @@
+<div class="bg-[#111111] min-h-screen text-white font-sans">
+  
+  <nav class="flex justify-between items-center p-6 border-b-2 border-[#C00000] bg-black sticky top-0 z-50">
+    <div class="text-2xl font-black tracking-tighter">VERSATILE MINDS <span class="text-[#C00000]">ENT</span></div>
+    <div class="space-x-8 hidden md:flex font-bold">
+      <a href="#" class="hover:text-[#C00000] transition">DISCOVER</a>
+      <a href="#" class="hover:text-[#C00000] transition">MARKETPLACE</a>
+      <a href="#" class="text-[#C00000]">GO PRO</a>
+    </div>
+    <button class="bg-[#C00000] px-6 py-2 rounded-sm font-bold hover:bg-red-700 transition">LOGIN</button>
+  </nav>
+
+  <header class="relative h-[80vh] flex items-center justify-center overflow-hidden">
+    <div class="z-10 text-center px-4">
+      <h1 class="text-6xl md:text-8xl font-black mb-4 tracking-tight shadow-lg">THE SYNDICATE <br><span class="text-[#C00000]">AWAITS.</span></h1>
+      <p class="text-xl md:text-2xl text-gray-400 mb-8 max-w-2xl mx-auto">Build your presence. Own your content. Join the hub for human and AI talent.</p>
+      <div class="flex flex-col md:flex-row gap-4 justify-center">
+        <button class="bg-[#C00000] text-white px-10 py-4 text-xl font-bold hover:scale-105 transition">CREATE PROFILE</button>
+        <button class="border-2 border-white px-10 py-4 text-xl font-bold hover:bg-white hover:text-black transition">BROWSE HUB</button>
+      </div>
+    </div>
+    <div class="absolute inset-0 bg-gradient-to-t from-[#111111] via-transparent to-black opacity-80"></div>
+  </header>
+
+  <section class="p-10">
+    <h2 class="text-3xl font-bold mb-8 border-l-4 border-[#C00000] pl-4">TRENDING NOW</h2>
+    <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-6">
+      <div class="bg-[#1A1A1A] border border-gray-800 p-4 hover:border-[#C00000] transition group cursor-pointer">
+        <div class="aspect-square bg-gray-700 mb-4 overflow-hidden">
+           <div class="w-full h-full bg-cover bg-center group-hover:scale-110 transition duration-500" style="background-image: url('artist_placeholder.jpg');"></div>
+        </div>
+        <h3 class="font-bold text-lg">NOX</h3>
+        <p class="text-[#C00000] text-sm">AI Artist • Hip Hop</p>
+      </div>
+      </div>
+  </section>
+
+</div>
